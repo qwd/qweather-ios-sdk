@@ -60584,15 +60584,7 @@
             "mangledName": "$s11QWeatherSDK0A0C15unownedExecutorScevp",
             "moduleName": "QWeatherSDK",
             "implicit": true,
-            "intro_Macosx": "10.15",
-            "intro_iOS": "13.0",
-            "intro_tvOS": "13.0",
-            "intro_watchOS": "6.0",
             "declAttributes": [
-              "Available",
-              "Available",
-              "Available",
-              "Available",
               "Final",
               "Nonisolated",
               "Semantics"
@@ -65594,16 +65586,37 @@
     {
       "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/JWTGenerator.swift",
       "kind": "IntegerLiteral",
-      "offset": 639,
+      "offset": 628,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/JWTGenerator.swift",
       "kind": "IntegerLiteral",
-      "offset": 702,
-      "length": 3,
-      "value": "900"
+      "offset": 693,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/JWTGenerator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 696,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/JWTGenerator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 802,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/JWTGenerator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 921,
+      "length": 2,
+      "value": "30"
     },
     {
       "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/util\/QWeatherError.swift",
@@ -65638,7 +65651,7 @@
       "kind": "StringLiteral",
       "offset": 372,
       "length": 7,
-      "value": "\"5.3.0\""
+      "value": "\"5.3.1\""
     },
     {
       "filePath": "\/Users\/lesliehan\/workspace\/qweathersdk\/5.0\/qweather-ios-sdk-source-code\/QWeatherSDK\/QWeather.swift",
