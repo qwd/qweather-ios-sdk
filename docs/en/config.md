@@ -13,7 +13,7 @@ Make sure you have created a Project and Credential, see [Project and KEY](https
 
 ## 2. Installation
 
-The latest version of iOS SDK is `5.3.0` ([Release note](https://github.com/qwd/qweather-ios-sdk/releases))
+The latest version of iOS SDK is `5.3.1` ([Release note](https://github.com/qwd/qweather-ios-sdk/releases))
 
 ### Swift Package Manager
 
@@ -24,6 +24,8 @@ The latest version of iOS SDK is `5.3.0` ([Release note](https://github.com/qwd/
 [Adding package dependencies to your app](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app)
 
 ### CocoaPods
+
+> **Hint:** Starting with version 5.3.1, this library will no longer publish updates via CocoaPods. This is because CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new Podspecs or releases. Existing CocoaPods releases will remain available, but no new versions will be published to CocoaPods. Please use Swift Package Manager (SPM) for the latest releases and future updates.
 
 QWeatherSDK can be installed via [CocoaPods](https://cocoapods.org/). CocoaPods is an open source dependency manager, if you haven't installed CocoaPods yet, please refer to [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html). The following steps assume that you have already completed the installation and setup of CocoaPods.
 
@@ -47,9 +49,11 @@ QWeatherSDK can be installed via [CocoaPods](https://cocoapods.org/). CocoaPods 
 
 3. Open a terminal and go to the directory containing the `Podfile` and run `$ pod install`
 
+
+
 ### Manual install
 
-- Download SDK: [QWeatherSDK 5.3.0](https://github.com/qwd/qweather-ios-sdk/releases/tag/5.3.0)
+- Download SDK: [QWeatherSDK 5.3.1](https://github.com/qwd/qweather-ios-sdk/releases/tag/5.3.1)
 - Add `QWeatherSDK.xcframework` to iOS/macOS target.
 
 ## 3. Add API Host and token
