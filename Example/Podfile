@@ -1,4 +1,9 @@
 
+#CocoaPods Support Notice
+#Starting with version 5.3.1, this library will no longer publish updates via CocoaPods. This is because CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new Podspecs or releases. Existing CocoaPods releases will remain available, but no new versions will be published to CocoaPods. Please use Swift Package Manager (SPM) for the latest releases and future updates.
+#Read-only plan: https://blog.cocoapods.org/CocoaPods-Specs-Repo/
+#Support plans: https://blog.cocoapods.org/CocoaPods-Support-Plans/
+
 def share_pods
 #  pod 'QWeather-SDK', '~> 5.3.0'
   pod 'QWeather-SDK', :path => '../'
@@ -9,3 +14,7 @@ target 'ExampleObjc' do
   platform :ios, '15.0'
  share_pods
 end
+
+
+
+

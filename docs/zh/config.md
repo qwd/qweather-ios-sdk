@@ -13,7 +13,7 @@
 
 ## 2、安装SDK
 
-当前iOS SDK的最新版本是`5.3.0`([更新记录](https://github.com/qwd/qweather-ios-sdk/releases))
+当前iOS SDK的最新版本是`5.3.1`([更新记录](https://github.com/qwd/qweather-ios-sdk/releases))
 
 ### Swift Package Manager
 
@@ -24,6 +24,8 @@
 [Adding package dependencies to your app](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app)
 
 ### CocoaPods
+
+> **Hint:**  从 5.3.1 开始，本库将不再通过 CocoaPods 发布更新。原因是 CocoaPods Trunk 已于 2026年12月2日进入只读模式，不再接受新的 Podspec 或版本发布。已发布的 CocoaPods 版本仍可安装使用，但后续版本不会推送到 CocoaPods。请使用 Swift Package Manager (SPM) 获取最新版本和后续更新。
 
 和风天气iOS SDK可以通过[CocoaPods](https://cocoapods.org/)进行安装。CocoaPods是一种开源依赖库管理器，如果你还未安装CocoaPods，请参考[CocoaPods快速开始](https://guides.cocoapods.org/using/getting-started.html)。下列步骤假设你已经完成了CocoaPods的安装和设置。
 
@@ -49,7 +51,7 @@
 
 ### 手动安装
 
-- 下载SDK：[QWeatherSDK 5.3.0](https://github.com/qwd/qweather-ios-sdk/releases/tag/5.3.0)
+- 下载SDK：[QWeatherSDK 5.3.1](https://github.com/qwd/qweather-ios-sdk/releases/tag/5.3.1)
 - 将 `QWeatherSDK.xcframework` 包导入到目标 Target 中
 
 ## 3、添加 API Host 和 Token

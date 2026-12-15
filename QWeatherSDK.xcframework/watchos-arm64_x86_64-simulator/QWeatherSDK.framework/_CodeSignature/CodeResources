@@ -6,51 +6,51 @@
 	<dict>
 		<key>Headers/QWeatherSDK-Swift.h</key>
 		<data>
-		+SJcajthazxLHFbGbLvw4/biag0=
+		/RXwDFfaNtbOCxTiTkKePEfRYYg=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4lDo/oIP85MnN9/dLnV9K/prqEo=
+		aArSeosYh93pGFefi5Wq/kVquis=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		dvWkmLLITL95657NCiRRsMVHVE8=
+		Bzz9aTISwtDOUmvuOWAnzv1ylU4=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		zezElh2u7j20nNaj/ItIjh/uVL8=
+		trt9qn6rsCjRaKIen9PmaGxqyU0=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		9NhXG+0sYGElGv5a/sVhG4t/fIA=
+		hZUlz8x5dUH3qWRxJTwJ2sIqN5g=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		zezElh2u7j20nNaj/ItIjh/uVL8=
+		trt9qn6rsCjRaKIen9PmaGxqyU0=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		/Mo3n4t9rERbNack6iCbvi9KeOA=
+		BWC5UTJtwn7ur2IUOw2OUxIi7bw=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		dvWkmLLITL95657NCiRRsMVHVE8=
+		Bzz9aTISwtDOUmvuOWAnzv1ylU4=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		k4l9mPDTL+KIvPRoW+PbJwCwXRw=
+		pIQWzWlUmyUcqjCliGtFD/2zG3A=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		5Y0tfBFPrRpbq0mDPP5rpZdBNFo=
+		5X8MeiJih3ssw0EV3AArVRSPq/A=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		k4l9mPDTL+KIvPRoW+PbJwCwXRw=
+		pIQWzWlUmyUcqjCliGtFD/2zG3A=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		vIeUACXMUnJcc5PC9IpIuLMi3oE=
+		pqLyTG6/UmWw2dUXK1N4L1Cjdeg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,77 +63,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/QpR0p+GNBHKvO7er8ijFGWxtgaYT8UBXN1pWPgVP/I=
+			LldMbd0rGoHA9G03xwBkKV0ZX3VqbNpmo+t0A7NwNlE=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tPjGTc/xbnrXso2XjuJKhD2hzHbzQLYLHjrFbUitPyY=
+			RLQxGnQVSKF0Mt0Moj7R0ox49Kl1Hm4GQLzpZYxBE78=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mFzUIW414XVClOWidecQv82wkIK37W1J2JUffpe8oaE=
+			xhqDXq25AQf6KJkm4a0kXPZW//yKVXJq7d9n4cABndU=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IwBtFHPiqSe7qoFaLhGUp7VcmtzcaMkbQpDDtAu21IA=
+			JmeDLbgbuozjPd8MZF/4+GxVNLfmkL1cHztdNhUukpM=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mFzUIW414XVClOWidecQv82wkIK37W1J2JUffpe8oaE=
+			xhqDXq25AQf6KJkm4a0kXPZW//yKVXJq7d9n4cABndU=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9MbE8Al1ISLWJ2RgdX0inMK8rAEe7bKeTJixi+z2keA=
+			zKsG2wLvetxo8AQYDYRMBjYvnP0LS1B65Q+LhUbm0cs=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tPjGTc/xbnrXso2XjuJKhD2hzHbzQLYLHjrFbUitPyY=
+			RLQxGnQVSKF0Mt0Moj7R0ox49Kl1Hm4GQLzpZYxBE78=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1ck3LA6qxUbbeD0XqaKeiMkmSAsNigQibDtODqRdx2U=
+			Fkpc8INMhrA3nIquq+Dp9IYMuJpEvwmWuTjEgEE32Zo=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IwsgPQT8L161dZJ6/3OuuprvrKEzR4Iw1EN2WKELHvY=
+			HP3MnJLoYBWjjPSThLTD7jqqldgjJm6SjiyyszN0E/4=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1ck3LA6qxUbbeD0XqaKeiMkmSAsNigQibDtODqRdx2U=
+			Fkpc8INMhrA3nIquq+Dp9IYMuJpEvwmWuTjEgEE32Zo=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JNo5rDf/qWYE3dU+97WU1akKBgoJfGG3XsAkJQeLNqg=
+			Q1PC7bFCzFxTP5mShuGMsU/2fevvqkvBi85dxadklOI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

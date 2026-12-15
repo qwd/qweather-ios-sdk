@@ -6,51 +6,51 @@
 	<dict>
 		<key>Headers/QWeatherSDK-Swift.h</key>
 		<data>
-		+SJcajthazxLHFbGbLvw4/biag0=
+		/RXwDFfaNtbOCxTiTkKePEfRYYg=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		uzDnK/DsQck1S4ZTXEr7HkEgCig=
+		gmKZC5tbCPp9l/o/b/9NswJi9cM=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.abi.json</key>
 		<data>
-		dvWkmLLITL95657NCiRRsMVHVE8=
+		Bzz9aTISwtDOUmvuOWAnzv1ylU4=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
-		Q/Jo5jv1ddz/7un8RUpEDGceyAk=
+		YmjW7W6DzD/jcN+NQfNe6DVrQmk=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftdoc</key>
 		<data>
-		5OO0BBj6f26iJZDiu957Nu2R+B8=
+		piLu+b2UBqOGzgltO2al63FB13o=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftinterface</key>
 		<data>
-		Q/Jo5jv1ddz/7un8RUpEDGceyAk=
+		YmjW7W6DzD/jcN+NQfNe6DVrQmk=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftmodule</key>
 		<data>
-		pPiFlpK6WaaXWfvFluJLk3vdl74=
+		X3A5mJ2iip4hyx1x33LDk15FA94=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.abi.json</key>
 		<data>
-		dvWkmLLITL95657NCiRRsMVHVE8=
+		Bzz9aTISwtDOUmvuOWAnzv1ylU4=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
-		KAHs2F8dkMRGyepU1iVi3LhNO1Q=
+		2TY1xB/H7s5dHvMi4r3fxPquPJM=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftdoc</key>
 		<data>
-		c/mG8h58XbgDbPZbbz2vpgAADXs=
+		L4WZ5dZabKmV4va+kxl4SOWP2nc=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftinterface</key>
 		<data>
-		KAHs2F8dkMRGyepU1iVi3LhNO1Q=
+		2TY1xB/H7s5dHvMi4r3fxPquPJM=
 		</data>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftmodule</key>
 		<data>
-		pE5S3jljOrVQWjtq1/rSU1YrkMo=
+		4uupTaXCgmwXzTgi3tG+Nebb+6k=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,77 +63,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/QpR0p+GNBHKvO7er8ijFGWxtgaYT8UBXN1pWPgVP/I=
+			LldMbd0rGoHA9G03xwBkKV0ZX3VqbNpmo+t0A7NwNlE=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tPjGTc/xbnrXso2XjuJKhD2hzHbzQLYLHjrFbUitPyY=
+			RLQxGnQVSKF0Mt0Moj7R0ox49Kl1Hm4GQLzpZYxBE78=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z0QbVEcOMlLEsUUgMhdxZBzGMOlCnV5UBktAqbLLKCo=
+			yC/aofNLPb32nXxW035NoY2l//pls7pM3KZxXGDhBJY=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FTtgqtoqT3j0DUh+eyE3js85RMNofzR4lK0bVjios1Q=
+			PY/cEgUImL0Kk7RM2ACaQyN4bwOBTj1XjvGod0mvkw0=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z0QbVEcOMlLEsUUgMhdxZBzGMOlCnV5UBktAqbLLKCo=
+			yC/aofNLPb32nXxW035NoY2l//pls7pM3KZxXGDhBJY=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/arm64-apple-xros-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vJLuzF4zgUnIb/6YNLlErTqziWHXcqG9rz9uymsKkDQ=
+			YTk8+mAI4+JiHKJjlTLzcwWbMfTLuXZ0A9y2YSR03lg=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tPjGTc/xbnrXso2XjuJKhD2hzHbzQLYLHjrFbUitPyY=
+			RLQxGnQVSKF0Mt0Moj7R0ox49Kl1Hm4GQLzpZYxBE78=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EO5TREAxWqFcvfbDUxiL+NMEySJ5IdrooDVaqaLViw8=
+			6s5x3TdGoxORTinqw/x9LZwpu7uVI+QnZYAiibK1WAE=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WZoip9vtspuO6xjgcbSkwO7t5OqWFOtRThmwcayGmko=
+			bESMntIn6E9W8V7MSfWKzv90mO/favE4csc7oYTa+y8=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EO5TREAxWqFcvfbDUxiL+NMEySJ5IdrooDVaqaLViw8=
+			6s5x3TdGoxORTinqw/x9LZwpu7uVI+QnZYAiibK1WAE=
 			</data>
 		</dict>
 		<key>Modules/QWeatherSDK.swiftmodule/x86_64-apple-xros-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqcLY6aKFQgSznBeJuji3wKcgOOe6nbD68Vx53et20M=
+			vcEtQZua1VW0t6ZE1juP6x40TQiCu6VnF2UmioV7bWw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
