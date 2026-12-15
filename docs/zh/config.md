@@ -25,6 +25,8 @@
 
 ### CocoaPods
 
+> **Hint:**  从 5.3.1 开始，本库将不再通过 CocoaPods 发布更新。原因是 CocoaPods Trunk 已于 2026年12月2日进入只读模式，不再接受新的 Podspec 或版本发布。已发布的 CocoaPods 版本仍可安装使用，但后续版本不会推送到 CocoaPods。请使用 Swift Package Manager (SPM) 获取最新版本和后续更新。
+
 和风天气iOS SDK可以通过[CocoaPods](https://cocoapods.org/)进行安装。CocoaPods是一种开源依赖库管理器，如果你还未安装CocoaPods，请参考[CocoaPods快速开始](https://guides.cocoapods.org/using/getting-started.html)。下列步骤假设你已经完成了CocoaPods的安装和设置。
 
 1. 在项目根目录创建名为`Podfile`的文件
@@ -33,7 +35,7 @@
 
      ```
      target '{YOUR_iOS_TARGET}' do
-        pod 'QWeather-SDK','~> 5.3.1'
+        pod 'QWeather-SDK','~> 5.3.0'
      end
      ```
 
@@ -41,7 +43,7 @@
 
      ```
      target '{YOUR_macOS_TARGET}' do
-        pod 'QWeather-SDK','~> 5.3.1'
+        pod 'QWeather-SDK','~> 5.3.0'
      end
      ```
 
